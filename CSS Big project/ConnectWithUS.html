@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Application Form</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+    }
+
+    /* Header */
+    .header {
+      background: #052f44;
+      padding: 20px;
+      text-align: center;
+      text-decoration-color: #333;
+     
+    }
+
+    .header h1 {
+      color: white;
+      font-size: 40px;
+      margin: 0;
+      font-family: "Georgia", serif;
+      padding-top: 90px;
+    }
+
+    .header h1 span {
+      font-weight: normal;
+    }
+
+    /* Navbar */
+    .navbar {
+      background: #ddd;
+      display: flex;
+      justify-content: center;
+    }
+
+    .navbar a {
+      padding: 15px 25px;
+      text-decoration: none;
+      color: #052f44;
+      font-weight: bold;
+    }
+
+    .navbar a:hover,
+    .navbar a.active {
+      background: #bfc3c6;
+    }
+     .footer-text {
+      font-weight: bold;
+      text-align: center;
+      margin-top: 25px;
+      font-size: 18px;
+      color: #003366;
+    }
+
+    footer {
+      background: #082a46;
+      color: #ddd;
+      padding: 30px 10%;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      font-size: 14px;
+    }
+
+    footer div {
+      margin-bottom: 15px;
+    }
+
+    footer h4 {
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    footer a {
+      color: #ddd;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    footer a:hover {
+      color: #ff9800;
+    }
+
+    .copyright {
+      text-align: center;
+      background: #061d30;
+      padding: 10px;
+      color: #aaa;
+      font-size: 13px;
+    }
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 50px auto;
+      background: #fff;
+      padding: 30px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    .container h2 {
+      margin-bottom: 20px;
+      color: #444;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input, select {
+      padding: 10px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      width: 100%;
+    }
+
+    input[type="file"] {
+      border: none;
+    }
+
+    .note {
+      font-size: 14px;
+      color: #555;
+      margin-top: -10px;
+      margin-bottom: 10px;
+    }
+
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-top: 10px;
+    }
+
+    .btn {
+      padding: 10px 20px;
+      border: none;
+      font-size: 16px;
+      color: #fff;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .btn-submit {
+      background: green;
+    }
+
+    .btn-reset {
+      background: red;
+    }
+
+    .btn:hover {
+      opacity: 0.9;
+    }
+
+  </style>
+</head>
+<body>
+   <div class="header">
+    <h1>Business<span>Solutions</span></h1>
+  </div>
+    <div class="navbar">
+    <a href="index.html" class="active">Home</a>
+    <a href="Aboutus.html" class="active">About us</a>
+    <a href="Services.html"class="active">Services</a>
+    <a href="ConnectWithUS.html"class="active">Connect With Us</a>
+    <a href="Contact.html"class="active">Contact</a>
+  </div>
+
+  <div class="container">
+    <h2>Connect With US</h2>
+    <h5>Your search will meet destination here</h5>
+    <form>
+      <input type="text" placeholder="Full Name" required>
+      <input type="number" placeholder="Phone Number" required>
+      <input type="email" placeholder="Mail ID" required>
+
+      <select required>
+        <option value="" disabled selected>Select your qualification</option>
+        <option>Bachelor's</option>
+        <option>Master's</option>
+        <option>PhD</option>
+        <option>Other</option>
+      </select>
+
+      <input type="text" placeholder="Enter branch" required>
+
+      <label>Upload CV</label>
+      <input type="file" accept=".pdf" required>
+      <p class="note">(*upload only in pdf format)</p>
+
+      <div class="btn-group">
+        <button type="submit" class="btn btn-submit">Submit</button>
+        <button type="reset" class="btn btn-reset">Reset</button>
+      </div>
+    </form>
+  </div>
+  
+  </div>
+   <!-- Footer Section -->
+  <footer>
+    <div>
+      <h4>CONTACT US</h4>
+      <p>Email: yourcompany@email.com</p>
+      <p>Address: 123 Business Street, Pune - MH, India</p>
+      <p>Phone: +91 1234567890</p>
+    </div>
+    <div>
+      <h4>GET UPDATED</h4>
+      <a href="#">Blog</a>
+      <a href="#">Facebook</a>
+      <a href="#">Twitter</a>
+    </div>
+  </footer>
+  <div class="copyright">
+    © Copyright 2025. All rights reserved.
+  </div>
+   
+
+</body>
+</html>
